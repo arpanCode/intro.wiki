@@ -1,4 +1,4 @@
-https://arpancode.github.io/intro.io/#classes
+[https://arpancode.github.io/intro.io](https://arpancode.github.io/intro.io)
 
 # Types
 
