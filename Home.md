@@ -1,8 +1,5 @@
 # Types
 
   - [AppDelegate](./AppDelegate)
+  - [TestA](./TestA)
   - [ViewController](./ViewController)
-
-# Global Functions
-
-  - [testA()](./testA\(\))

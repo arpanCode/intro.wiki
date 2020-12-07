@@ -2,13 +2,7 @@
 <summary>Types</summary>
 
   - [AppDelegate](./AppDelegate)
+  - [TestA](./TestA)
   - [ViewController](./ViewController)
-
-</details>
-
-<details>
-<summary>Global Functions</summary>
-
-  - [testA()](./testA\(\))
 
 </details>
